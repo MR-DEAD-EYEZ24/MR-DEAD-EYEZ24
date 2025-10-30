@@ -1,0 +1,117 @@
+.dashboard {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.dashboard-header select, .dashboard-header button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+.dashboard-header button {
+  background: #4caf50;
+  color: white;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.filter-tabs button {
+  padding: 10px 20px;
+  background: white;
+  border-radius: 5px;
+}
+
+.filter-tabs button.active {
+  background: #2196f3;
+  color: white;
+}
+
+.orders-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.order-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.status {
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.status-pending { background: #fff3e0; color: #f57c00; }
+.status-confirmed { background: #e3f2fd; color: #1976d2; }
+.status-preparing { background: #fff9c4; color: #f57f17; }
+.status-ready { background: #f3e5f5; color: #7b1fa2; }
+
+.order-items {
+  margin: 15px 0;
+}
+
+.order-item {
+  padding: 5px 0;
+  color: #666;
+}
+
+.order-details p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+.order-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.order-actions button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.btn-primary {
+  background: #4caf50;
+  color: white;
+}
+
+.btn-view {
+  background: #2196f3;
+  color: white;
+}
+
+.no-orders, .no-restaurant {
+  text-align: center;
+  padding: 60px;
+  background: white;
+  border-radius: 8px;
+}

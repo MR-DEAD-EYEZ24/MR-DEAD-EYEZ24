@@ -1,0 +1,97 @@
+.driver-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.driver-dashboard h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.tabs button {
+  padding: 12px 24px;
+  background: white;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.tabs button.active {
+  background: #4caf50;
+  color: white;
+}
+
+.orders-list {
+  display: grid;
+  gap: 20px;
+}
+
+.order-card {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.order-header h3 {
+  font-size: 1.5rem;
+}
+
+.status {
+  padding: 6px 14px;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.status-ready { background: #f3e5f5; color: #7b1fa2; }
+.status-assigned { background: #e0f2f1; color: #00796b; }
+.status-picked_up { background: #e1f5fe; color: #0288d1; }
+.status-on_the_way { background: #e8f5e9; color: #388e3c; }
+.status-delivered { background: #c8e6c9; color: #2e7d32; }
+
+.order-info {
+  margin-bottom: 20px;
+}
+
+.order-info p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.accept-btn, .update-btn {
+  width: 100%;
+  padding: 14px;
+  background: #4caf50;
+  color: white;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.accept-btn:hover, .update-btn:hover {
+  background: #45a049;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 60px;
+  background: white;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  color: #666;
+}
